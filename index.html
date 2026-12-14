@@ -355,7 +355,8 @@ a.case-link:hover{transform:translateY(-1px);background:#ffd97a}
 .contact-card .sub{display:block;color:var(--faint);font-size:13.5px;margin-top:3px}
 .copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:18px}
 /* botões flutuantes: WhatsApp + voltar ao topo */
-.float-stack{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;flex-direction:column;align-items:center;gap:12px}
+.float-stack{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;display:flex;flex-direction:column;align-items:center;gap:12px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility 0s linear .25s}
+.float-stack.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:opacity .25s,transform .25s,visibility 0s}
 .float-btn{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none;cursor:pointer;transition:transform .15s,background .2s,border-color .2s,opacity .25s}
 .float-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 .float-whatsapp{width:56px;height:56px;background:#25d366;color:#04331d;border:1px solid rgba(37,211,102,.45);box-shadow:0 12px 30px rgba(0,0,0,.45),0 6px 18px rgba(37,211,102,.28)}
@@ -990,7 +991,7 @@ a.case-link:hover{background:var(--gold);border-color:var(--gold);color:#171002}
   </div>
 </footer>
 
-<div class="float-stack">
+<div class="float-stack" id="floatStack" aria-hidden="true" inert>
   <button class="float-btn float-top" id="backToTop" type="button" aria-label="Voltar ao topo" title="Voltar ao topo">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
   </button>
@@ -1031,6 +1032,32 @@ a.case-link:hover{background:var(--gold);border-color:var(--gold);color:#171002}
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
   },{threshold:.08});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+  // flutuantes (zap + seta) só aparecem quando o botão principal do zap sai da tela
+  var floatStack=document.getElementById('floatStack');
+  var heroWhats=document.querySelector('.hero .btn.whatsapp');
+  function updateFloats(){
+    if(!floatStack||!heroWhats)return;
+    // 64px = altura da nav fixa: sumiu quando passa por baixo dela
+    var show=heroWhats.getBoundingClientRect().bottom<=64;
+    floatStack.classList.toggle('is-visible',show);
+    if(show){
+      floatStack.removeAttribute('aria-hidden');
+      floatStack.removeAttribute('inert');
+    }else{
+      floatStack.setAttribute('aria-hidden','true');
+      floatStack.setAttribute('inert','');
+    }
+  }
+  var floatTicking=false;
+  function requestFloatUpdate(){
+    if(floatTicking)return;
+    floatTicking=true;
+    requestAnimationFrame(function(){floatTicking=false;updateFloats();});
+  }
+  window.addEventListener('scroll',requestFloatUpdate,{passive:true});
+  window.addEventListener('resize',requestFloatUpdate);
+  updateFloats();
 
   // voltar ao topo
   var backToTop=document.getElementById('backToTop');
