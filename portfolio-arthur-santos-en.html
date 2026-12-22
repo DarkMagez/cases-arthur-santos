@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Anonymized SEO case portfolio by Arthur Alves dos Santos, Senior SEO Analyst II from Brazil, with 10+ years of SEO experience: technical SEO, content and GEO/LLMO. Full cases, estimated organic traffic charts and specialties. Clients are presented in anonymized form, with no sensitive data." />
+<link rel="icon" href="data:," />
+<title>Arthur Santos — SEO, GEO/LLMO &amp; Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#000000; --bg2:#020a12; --panel:#04101a; --panel2:#081c2c;
+    --gold:#f0b93e; --gold-soft:#ffd97a; --eyes:#ffd83d;
+    --blue:#35b6f2; --cyan:#7fd4f7; --robe:#1b7fc4;
+    --text:#ffffff; --muted:#e9dcbc; --faint:#9fc6da;
+    --line:rgba(53,182,242,.28); --line-gold:rgba(240,185,62,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:radial-gradient(1100px 520px at 85% -80px,rgba(27,127,196,.28),transparent 60%),radial-gradient(800px 420px at -10% 240px,rgba(240,185,62,.10),transparent 55%),var(--bg);color:var(--text);font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  h1,h2,h3{font-family:Sora,Manrope,system-ui,sans-serif;line-height:1.12;margin:0}
+  a{color:var(--cyan)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:18px;min-height:56px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+  .brand{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--text);text-decoration:none;font-size:15px}
+  .brand span{color:var(--gold)}
+  nav .links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+  nav .links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;padding:8px 10px;border-radius:8px;min-height:36px;display:inline-flex;align-items:center}
+  nav .links a:hover{color:var(--eyes);background:var(--panel2)}
+
+  header{padding:64px 0 40px}
+  .kicker{font-family:"JetBrains Mono",monospace;color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+  h1{font-size:clamp(40px,7vw,68px);font-weight:800}
+  h1 .hat{color:var(--gold)}
+  .role{font-family:Sora,sans-serif;font-size:clamp(20px,3.4vw,30px);font-weight:700;color:var(--blue);margin:10px 0 18px}
+  .intro{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:760px;margin:0 0 28px}
+  .intro strong{color:var(--text)}
+  .intro .g{color:var(--gold-soft);font-weight:700}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--line)}
+  .btn-gold{background:var(--gold);color:#1a1200;border-color:var(--gold)}
+  .btn-gold:hover{background:var(--eyes)}
+  .btn-blue{background:var(--robe);color:#fff;border-color:var(--blue)}
+  .btn-blue:hover{background:var(--blue);color:#00131f}
+  .btn-ghost{background:var(--panel);color:var(--cyan)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+
+  .brands{margin-top:44px;border-top:1px solid var(--line);padding-top:22px}
+  .brands p{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 14px}
+  .brand-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+  .brand-list li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;color:var(--muted)}
+
+  section{padding:52px 0 8px}
+  .sec-head{margin-bottom:26px}
+  .sec-num{font-family:"JetBrains Mono",monospace;color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
+  h2{font-size:clamp(28px,4.6vw,40px);font-weight:800}
+  .sec-sub{color:var(--muted);font-size:17px;max-width:760px;margin:12px 0 0}
+  .sec-sub strong{color:var(--gold-soft)}
+
+  .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .case{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px}
+  .case.wide{grid-column:1/-1}
+  .case h3{font-size:26px;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);border:1px solid var(--line-gold);border-radius:999px;padding:5px 12px}
+  .case .served{color:var(--faint);font-size:15px;font-weight:500}
+  .chart-box{margin-top:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);padding:18px 18px 10px}
+  .chart-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .chart-title{font-family:Sora,sans-serif;font-weight:700;font-size:19px;margin:0}
+  .chart-range{font-family:"JetBrains Mono",monospace;color:var(--faint);font-size:13px;margin:4px 0 0}
+  .estimate{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
+  .chart{width:100%;height:auto;display:block;margin-top:8px}
+  .chart text{font-family:"JetBrains Mono",monospace;font-size:12px;fill:var(--faint)}
+  .chart .callout-label{fill:var(--cyan);font-size:11px;letter-spacing:.08em}
+  .chart .callout-value{fill:#fff;font-size:21px;font-weight:700;font-family:Sora,sans-serif}
+  .case-desc{color:var(--muted);font-size:16.5px;margin:18px 0 0}
+  .case-desc strong{color:var(--text)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  .stat{border:1px solid var(--line-gold);border-radius:14px;background:var(--bg2);padding:16px 18px}
+  .stat .label{font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin:0 0 6px}
+  .stat .value{font-family:Sora,sans-serif;font-size:clamp(24px,4vw,34px);font-weight:800;margin:0}
+  .stat .value.gold{color:var(--gold)}
+
+  .spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .spec{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:24px}
+  .spec h3{font-size:20px;color:var(--gold-soft);margin-bottom:10px}
+  .spec p{color:var(--muted);margin:0 0 16px;font-size:15.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+  .chips li{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--cyan);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--bg2)}
+
+  .research{display:grid;gap:14px}
+  .paper{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+  .paper p{margin:0;font-size:17px;font-weight:600;max-width:760px}
+  .paper a{font-family:"JetBrains Mono",monospace;font-size:13.5px;font-weight:700;color:var(--gold);text-decoration:none;border:1px solid var(--line-gold);border-radius:10px;padding:10px 16px;min-height:40px;display:inline-flex;align-items:center;white-space:nowrap}
+  .paper a:hover{background:var(--gold);color:#1a1200}
+
+  .stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .stack{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .stack h3{font-size:18px;color:var(--blue);margin-bottom:16px}
+  .stack .chips li{color:var(--muted);font-family:Manrope,sans-serif;font-size:14px;font-weight:600;padding:7px 14px}
+
+  .summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:26px}
+  .panel h3{font-size:20px;color:var(--gold-soft);margin-bottom:18px}
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+  .timeline li{border-left:2px solid var(--robe);padding-left:16px}
+  .timeline .what{font-weight:700;font-size:16.5px}
+  .timeline .where{color:var(--cyan);font-weight:600}
+  .timeline .when{display:block;font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--faint);margin-top:2px}
+  .langs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+  .lang{border:1px solid var(--line-gold);border-radius:14px;background:var(--bg2);padding:16px 18px;text-align:center}
+  .lang .name{font-family:Sora,sans-serif;font-weight:800;font-size:18px;margin:0 0 4px}
+  .lang .level{color:var(--faint);font-size:14px;margin:0}
+
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:26px}
+  .contact-card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;text-decoration:none;color:var(--text)}
+  .contact-card:hover{border-color:var(--gold)}
+  .contact-card .kind{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+  .contact-card .value{font-family:Sora,sans-serif;font-weight:700;font-size:19px;margin:0 0 6px;word-break:break-word}
+  .contact-card .note{color:var(--faint);font-size:14.5px;margin:0}
+
+  footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;color:var(--faint);font-size:14.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--cyan);text-decoration:none;padding:6px 0;display:inline-block}
+
+  @media (max-width:860px){
+    .case-grid,.spec-grid,.stack-grid,.summary-grid,.contact-grid{grid-template-columns:1fr}
+    header{padding:44px 0 32px}
+    section{padding:40px 0 4px}
+    .stats{grid-template-columns:1fr}
+    .langs{grid-template-columns:1fr}
+    nav .links{display:none}
+    .case,.spec,.stack,.panel{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media print{nav,.ctas{display:none}body{background:#000}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">arthur.santos <span>/seo+geo</span></a>
+    <div class="links">
+      <a href="#cases">Cases</a>
+      <a href="#specialties">Specialties</a>
+      <a href="#research">Research</a>
+      <a href="#tools">Tools</a>
+      <a href="#summary">Summary</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <p class="kicker">Portfolio · Osasco / São Paulo, Brazil</p>
+    <h1>Arthur <span class="hat">Santos</span></h1>
+    <p class="role">SEO, GEO/LLMO &amp; Data Analyst</p>
+    <p class="intro">For <strong>more than 10 years</strong> I have turned organic search into growth with <span class="g">technical SEO, GEO/LLMO/AEO and data</span>. I help brands get found on Google and in AI answers, converting traffic into <strong>bookings, appointments and sales</strong>.</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="https://wa.me/5511991807459">Message on WhatsApp</a>
+      <a class="btn btn-blue" href="https://calendar.app.google/xVYbJuRwhggkGBY39">Schedule a call</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/arthur-alves-santos/">LinkedIn</a>
+      <a class="btn btn-ghost" href="#cases">See the cases ↓</a>
+    </div>
+    <div class="brands">
+      <p>Some brands I have worked with</p>
+      <ul class="brand-list">
+        <li>Hospital Israelita Albert Einstein</li>
+        <li>Grupo Fleury</li>
+        <li>Labs a+ Medicina Diagnóstica</li>
+        <li>Lafe Laboratório</li>
+        <li>Clínica Felippe Mattoso</li>
+        <li>Grupo Accor</li>
+        <li>ibis</li>
+        <li>Mercure</li>
+        <li>Pullman</li>
+        <li>Novotel</li>
+        <li>Smart Fit</li>
+        <li>Vivo</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="cases">
+    <div class="sec-head">
+      <p class="sec-num">01 · Cases</p>
+      <h2>Cases and results</h2>
+      <p class="sec-sub"><strong>For confidentiality,</strong> clients are presented in anonymized form. In an interview, the cases are detailed as needed. Traffic figures are tool estimates.</p>
+    </div>
+
+    <div class="case-grid">
+      <article class="case wide">
+        <h3>Case A <span class="tag">Recurring SEO</span> <span class="served">client served on an ongoing basis</span></h3>
+        <div class="chart-box">
+          <div class="chart-top">
+            <div>
+              <p class="chart-title">Estimated organic traffic</p>
+              <p class="chart-range">August 2023 — December 2026</p>
+            </div>
+            <span class="estimate">Tool estimate</span>
+          </div>
+          <svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Line chart of estimated organic traffic for Case A, rising from 66,500 in August 2023 to 147,939 in December 2026">
+            <defs>
+              <linearGradient id="fillA" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#35b6f2" stop-opacity=".38"/>
+                <stop offset="1" stop-color="#35b6f2" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g stroke="rgba(53,182,242,.18)"><line x1="70" y1="40" x2="650" y2="40"/><line x1="70" y1="110" x2="650" y2="110"/><line x1="70" y1="180" x2="650" y2="180"/></g>
+            <line x1="70" y1="250" x2="650" y2="250" stroke="rgba(240,185,62,.55)"/>
+            <text x="8" y="44">195.3K</text><text x="8" y="114">130.2K</text><text x="14" y="184">65.1K</text><text x="52" y="254">0</text>
+            <polygon points="70,178 120,172 160,150 200,162 240,142 280,154 320,132 360,140 400,118 440,126 480,100 520,108 550,72 580,88 610,66 650,91 650,250 70,250" fill="url(#fillA)"/>
+            <polyline points="70,178 120,172 160,150 200,162 240,142 280,154 320,132 360,140 400,118 440,126 480,100 520,108 550,72 580,88 610,66 650,91" fill="none" stroke="#7fd4f7" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="70" cy="178" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <circle cx="650" cy="91" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <text x="86" y="166">Aug/23 · 66,500</text>
+            <g>
+              <rect x="478" y="18" width="158" height="62" rx="10" fill="#04101a" stroke="rgba(53,182,242,.5)"/>
+              <text class="callout-label" x="494" y="40">DECEMBER 2026</text>
+              <text x="494" y="57" fill="#e9dcbc">Organic traffic</text>
+              <text class="callout-value" x="494" y="76">147,939</text>
+            </g>
+            <text x="52" y="278">Aug/23</text><text x="222" y="278">Jan/24</text><text x="392" y="278">Jan/25</text><text x="532" y="278">Jan/26</text><text x="612" y="278">Dec/26</text>
+          </svg>
+        </div>
+        <p class="case-desc"><strong>One of my current clients.</strong> Ongoing SEO work since August 2023, with continuous monitoring to date.</p>
+        <div class="stats">
+          <div class="stat"><p class="label">Start of work · Aug/2023</p><p class="value">66,500</p></div>
+          <div class="stat"><p class="label">December 2026</p><p class="value">147,939</p></div>
+          <div class="stat"><p class="label">Growth in the period</p><p class="value gold">+122%</p></div>
+        </div>
+      </article>
+
+      <article class="case">
+        <h3>Case B</h3>
+        <div class="chart-box">
+          <div class="chart-top">
+            <div>
+              <p class="chart-title">Estimated organic traffic</p>
+              <p class="chart-range">January 2019 — 2026</p>
+            </div>
+            <span class="estimate">Tool estimate</span>
+          </div>
+          <svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Line chart of estimated organic traffic for Case B, peaking above 7.5 thousand around 2024">
+            <defs><linearGradient id="fillB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35b6f2" stop-opacity=".38"/><stop offset="1" stop-color="#35b6f2" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="rgba(53,182,242,.18)"><line x1="70" y1="70" x2="650" y2="70"/><line x1="70" y1="140" x2="650" y2="140"/><line x1="70" y1="200" x2="650" y2="200"/></g>
+            <line x1="70" y1="250" x2="650" y2="250" stroke="rgba(240,185,62,.55)"/>
+            <text x="22" y="74">7.5K</text><text x="34" y="144">5K</text><text x="22" y="204">2.5K</text><text x="52" y="254">0</text>
+            <polygon points="70,244 150,240 230,228 310,205 370,175 420,185 460,150 500,62 530,150 560,138 590,152 620,145 650,198 650,250 70,250" fill="url(#fillB)"/>
+            <polyline points="70,244 150,240 230,228 310,205 370,175 420,185 460,150 500,62 530,150 560,138 590,152 620,145 650,198" fill="none" stroke="#7fd4f7" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="500" cy="62" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <g>
+              <rect x="96" y="52" width="190" height="62" rx="10" fill="#04101a" stroke="rgba(53,182,242,.5)"/>
+              <text class="callout-label" x="112" y="74">PEAK · AROUND 2024</text>
+              <text x="112" y="91" fill="#e9dcbc">Organic traffic</text>
+              <text class="callout-value" x="112" y="110">7.5K+</text>
+            </g>
+            <text x="52" y="278">Jan/19</text><text x="222" y="278">Jan/21</text><text x="392" y="278">Jan/23</text><text x="532" y="278">Jan/25</text><text x="612" y="278">2026</text>
+          </svg>
+        </div>
+        <p class="case-desc">New domain, unknown brand. E-commerce optimization in the American market, in a specific and competitive niche. E-commerce revenue went from zero to five figures in US$.</p>
+      </article>
+
+      <article class="case">
+        <h3>Case C</h3>
+        <div class="chart-box">
+          <div class="chart-top">
+            <div>
+              <p class="chart-title">Estimated organic traffic</p>
+              <p class="chart-range">March 2023 — December 2025</p>
+            </div>
+            <span class="estimate">Tool estimate</span>
+          </div>
+          <svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Line chart of estimated organic traffic for Case C, from 3,813 in March 2023 to 18,625 in December 2025">
+            <defs><linearGradient id="fillC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35b6f2" stop-opacity=".38"/><stop offset="1" stop-color="#35b6f2" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="rgba(53,182,242,.18)"><line x1="70" y1="50" x2="650" y2="50"/><line x1="70" y1="120" x2="650" y2="120"/><line x1="70" y1="185" x2="650" y2="185"/></g>
+            <line x1="70" y1="250" x2="650" y2="250" stroke="rgba(240,185,62,.55)"/>
+            <text x="28" y="54">44K</text><text x="16" y="124">29.4K</text><text x="16" y="189">14.7K</text><text x="52" y="254">0</text>
+            <polygon points="70,232 160,224 270,222 370,220 440,214 490,180 530,120 565,55 590,95 615,120 650,161 650,250 70,250" fill="url(#fillC)"/>
+            <polyline points="70,232 160,224 270,222 370,220 440,214 490,180 530,120 565,55 590,95 615,120 650,161" fill="none" stroke="#7fd4f7" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="70" cy="232" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <circle cx="650" cy="161" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <text x="86" y="220">Mar/23 · 3,813</text>
+            <g>
+              <rect x="96" y="52" width="172" height="62" rx="10" fill="#04101a" stroke="rgba(53,182,242,.5)"/>
+              <text class="callout-label" x="112" y="74">DECEMBER 2025</text>
+              <text x="112" y="91" fill="#e9dcbc">Organic traffic</text>
+              <text class="callout-value" x="112" y="110">18,625</text>
+            </g>
+            <text x="52" y="278">Mar/23</text><text x="292" y="278">Jan/24</text><text x="462" y="278">Jan/25</text><text x="606" y="278">Dec/25</text>
+          </svg>
+        </div>
+        <p class="case-desc">Recovery and increase in organic traffic after a migration done in non-compliance.</p>
+      </article>
+
+      <article class="case">
+        <h3>Case D</h3>
+        <div class="chart-box">
+          <div class="chart-top">
+            <div>
+              <p class="chart-title">Estimated organic traffic</p>
+              <p class="chart-range">January 2023 — December 2026</p>
+            </div>
+            <span class="estimate">Tool estimate</span>
+          </div>
+          <svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Line chart of estimated organic traffic for Case D, reaching 38,705 in December 2026">
+            <defs><linearGradient id="fillD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35b6f2" stop-opacity=".38"/><stop offset="1" stop-color="#35b6f2" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="rgba(53,182,242,.18)"><line x1="70" y1="55" x2="650" y2="55"/><line x1="70" y1="125" x2="650" y2="125"/><line x1="70" y1="190" x2="650" y2="190"/></g>
+            <line x1="70" y1="250" x2="650" y2="250" stroke="rgba(240,185,62,.55)"/>
+            <text x="16" y="59">55.7K</text><text x="16" y="129">37.1K</text><text x="16" y="194">18.6K</text><text x="52" y="254">0</text>
+            <polygon points="70,148 130,138 190,146 250,152 310,140 370,150 430,128 480,142 530,112 580,96 650,104 650,250 70,250" fill="url(#fillD)"/>
+            <polyline points="70,148 130,138 190,146 250,152 310,140 370,150 430,128 480,142 530,112 580,96 650,104" fill="none" stroke="#7fd4f7" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="650" cy="104" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <g>
+              <rect x="430" y="52" width="172" height="62" rx="10" fill="#04101a" stroke="rgba(53,182,242,.5)"/>
+              <text class="callout-label" x="446" y="74">DECEMBER 2026</text>
+              <text x="446" y="91" fill="#e9dcbc">Organic traffic</text>
+              <text class="callout-value" x="446" y="110">38,705</text>
+            </g>
+            <text x="52" y="278">Jan/23</text><text x="222" y="278">Jan/24</text><text x="392" y="278">Jan/25</text><text x="532" y="278">Jan/26</text><text x="612" y="278">Dec/26</text>
+          </svg>
+        </div>
+        <p class="case-desc">The platform had many blockers from the IT team due to internal issues, and I achieved results only with on-page changes.</p>
+      </article>
+
+      <article class="case">
+        <h3>Case E</h3>
+        <div class="chart-box">
+          <div class="chart-top">
+            <div>
+              <p class="chart-title">Estimated organic traffic</p>
+              <p class="chart-range">August — December 2026</p>
+            </div>
+            <span class="estimate">Tool estimate</span>
+          </div>
+          <svg class="chart" viewBox="0 0 680 300" role="img" aria-label="Line chart of estimated organic traffic for Case E, reaching approximately 6.3 thousand in December 2026">
+            <defs><linearGradient id="fillE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35b6f2" stop-opacity=".38"/><stop offset="1" stop-color="#35b6f2" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="rgba(53,182,242,.18)"><line x1="70" y1="60" x2="650" y2="60"/><line x1="70" y1="125" x2="650" y2="125"/><line x1="70" y1="190" x2="650" y2="190"/></g>
+            <line x1="70" y1="250" x2="650" y2="250" stroke="rgba(240,185,62,.55)"/>
+            <text x="22" y="64">6.3K</text><text x="22" y="129">4.2K</text><text x="22" y="194">2.1K</text><text x="52" y="254">0</text>
+            <polygon points="70,248 170,247 250,240 320,215 380,190 440,165 490,105 540,82 590,72 650,60 650,250 70,250" fill="url(#fillE)"/>
+            <polyline points="70,248 170,247 250,240 320,215 380,190 440,165 490,105 540,82 590,72 650,60" fill="none" stroke="#7fd4f7" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="650" cy="60" r="6" fill="#020a12" stroke="#35b6f2" stroke-width="3"/>
+            <g>
+              <rect x="96" y="52" width="172" height="62" rx="10" fill="#04101a" stroke="rgba(53,182,242,.5)"/>
+              <text class="callout-label" x="112" y="74">DECEMBER 2026</text>
+              <text x="112" y="91" fill="#e9dcbc">Organic traffic</text>
+              <text class="callout-value" x="112" y="110">≈ 6.3K</text>
+            </g>
+            <text x="52" y="278">Aug/26</text><text x="202" y="278">Sep/26</text><text x="342" y="278">Oct/26</text><text x="482" y="278">Nov/26</text><text x="612" y="278">Dec/26</text>
+          </svg>
+        </div>
+        <p class="case-desc">Migration from subdomain to subdirectory of the main site, without using redirects.</p>
+        <p class="case-desc">Specific niche.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="specialties">
+    <div class="sec-head">
+      <p class="sec-num">02 · Specialties</p>
+      <h2>What I deliver</h2>
+      <p class="sec-sub">From the technical audit to presence in AI answers — data-driven strategy, from diagnosis to testing.</p>
+    </div>
+    <div class="spec-grid">
+      <article class="spec">
+        <h3>Technical SEO &amp; audits</h3>
+        <p>Crawlability, indexing, information architecture, performance, structured data and the technical health of websites.</p>
+        <ul class="chips"><li>Audit</li><li>Indexing</li><li>Core Web Vitals</li><li>Schema</li></ul>
+      </article>
+      <article class="spec">
+        <h3>GEO / LLMO / AEO</h3>
+        <p>Brand presence and citation in AI answers: AI Overviews, ChatGPT, Gemini, Perplexity and Claude — content, entities and authority prepared for generative search.</p>
+        <ul class="chips"><li>AI Overviews</li><li>ChatGPT</li><li>Gemini</li><li>Perplexity</li><li>Claude</li></ul>
+      </article>
+      <article class="spec">
+        <h3>Data &amp; dashboards</h3>
+        <p>Organic performance analysis and dashboards that turn search data into decisions: what to prioritize, where to invest and what to fix first.</p>
+        <ul class="chips"><li>GA4</li><li>Search Console</li><li>Looker Studio</li></ul>
+      </article>
+      <article class="spec">
+        <h3>CRO &amp; A/B testing</h3>
+        <p>Conversion optimization through experimentation: hypotheses, A/B tests and reading results for pages that receive organic traffic.</p>
+        <ul class="chips"><li>A/B tests</li><li>VWO</li><li>Conversion</li></ul>
+      </article>
+      <article class="spec">
+        <h3>Automation</h3>
+        <p>Routines and integrations that eliminate manual SEO work: data collection, cross-referencing and monitoring at scale.</p>
+        <ul class="chips"><li>Python</li><li>n8n</li><li>Google Apps Script</li></ul>
+      </article>
+      <article class="spec">
+        <h3>International SEO &amp; e-commerce</h3>
+        <p>Organic strategy for stores and operations across multiple markets: catalogs, categories, hreflang and localized content.</p>
+        <ul class="chips"><li>VTEX</li><li>WooCommerce</li><li>International</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="sec-head">
+      <p class="sec-num">03 · Research</p>
+      <h2>My research</h2>
+    </div>
+    <div class="research">
+      <div class="paper">
+        <p>“Model of the relationship between landing page characteristics and Google results”</p>
+        <a href="https://darkmagez.github.io/cases-arthur-santos/assets/pesquisa-fia-fatores-de-ranking-arthur-santos.pdf">Download paper (PDF)</a>
+      </div>
+      <div class="paper">
+        <p>“Analysis and proposal to improve the Digital Maturity Index of Editora Livro Rápido”</p>
+        <a href="https://darkmagez.github.io/cases-arthur-santos/assets/pesquisa-mba-indice-maturidade-digital-arthur-santos.pdf">Download paper (PDF)</a>
+      </div>
+      <div class="paper">
+        <p>“A study and practical evaluation of website optimization techniques for search systems”</p>
+        <a href="https://darkmagez.github.io/cases-arthur-santos/assets/pesquisa-graduacao-otimizacao-websites-arthur-santos.pdf">Download paper (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="sec-head">
+      <p class="sec-num">04 · Tools</p>
+      <h2>Working stack</h2>
+      <p class="sec-sub">A lean stack, from crawl to deploy.</p>
+    </div>
+    <div class="stack-grid">
+      <article class="stack">
+        <h3>SEO &amp; data</h3>
+        <ul class="chips"><li>SEMrush</li><li>Ahrefs</li><li>Similarweb</li><li>Screaming Frog</li><li>Sitebulb</li><li>DeepCrawl</li><li>Search Console</li><li>GA4</li><li>Looker Studio</li><li>VWO</li></ul>
+      </article>
+      <article class="stack">
+        <h3>CMS &amp; e-commerce</h3>
+        <ul class="chips"><li>WordPress</li><li>WooCommerce</li><li>Drupal</li><li>Adobe Experience Manager (AEM)</li><li>VTEX</li><li>Shopify</li><li>Nuvemshop</li></ul>
+      </article>
+      <article class="stack">
+        <h3>Automation &amp; infra</h3>
+        <ul class="chips"><li>Python</li><li>n8n</li><li>HTML/CSS</li><li>JavaScript</li><li>GitHub</li><li>Figma</li><li>Jira</li><li>SSH</li><li>DNS</li><li>SSL/HTTPS</li><li>cPanel</li><li>Deploy</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="summary">
+    <div class="sec-head">
+      <p class="sec-num">05 · Summary</p>
+      <h2>Career and education, in short</h2>
+      <p class="sec-sub">The full detail is in my résumé — here, just the quick map.</p>
+    </div>
+    <div class="summary-grid">
+      <article class="panel">
+        <h3>Career</h3>
+        <ul class="timeline">
+          <li><span class="what">Senior SEO Analyst II</span> · <span class="where">apis3</span><span class="when">2022 — present · progression Mid-level → Senior → Senior II</span></li>
+          <li><span class="what">Mid-level SEO Analyst</span> · <span class="where">Lana Brasiles</span><span class="when">2020 — 2022 · international e-commerce</span></li>
+          <li><span class="what">Junior SEO Analyst</span> · <span class="where">Cadastra</span><span class="when">2019 — 2020 · Vivo account</span></li>
+          <li><span class="what">Digital Marketing Analyst</span><span class="when">2014 — 2021 · in parallel</span></li>
+          <li><span class="what">Junior Front-end Developer</span> · <span class="where">Elógica</span><span class="when">2013 — 2014</span></li>
+        </ul>
+      </article>
+      <article class="panel">
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li><span class="what">Postgraduate degree in Analytics &amp; AI</span> · <span class="where">FIA</span><span class="when">2022 — 2024</span></li>
+          <li><span class="what">Extension course in Data Analysis for Decision Making</span> · <span class="where">FIA Business School (Labdata)</span></li>
+          <li><span class="what">MBA in Digital Marketing</span> · <span class="where">Anhembi Morumbi</span><span class="when">2018 — 2020</span></li>
+          <li><span class="what">Bachelor’s degree in Information Systems</span> · <span class="where">Barros Melo</span><span class="when">2011 — 2015</span></li>
+        </ul>
+      </article>
+    </div>
+    <div class="langs">
+      <div class="lang"><p class="name">English</p><p class="level">Professional intermediate</p></div>
+      <div class="lang"><p class="name">Spanish</p><p class="level">Professional intermediate</p></div>
+      <div class="lang"><p class="name">Portuguese</p><p class="level">Native</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head">
+      <p class="sec-num">06 · Contact</p>
+      <h2>Shall we talk SEO, GEO and data?</h2>
+      <p class="sec-sub">Arthur Santos · Osasco/SP, Brazil. Open to conversations about technical SEO, presence in generative search and data-driven strategy.</p>
+    </div>
+    <div class="contact-grid">
+      <a class="contact-card" href="https://wa.me/5511991807459">
+        <p class="kind">WhatsApp</p>
+        <p class="value">+55 11 99180-7459</p>
+        <p class="note">Direct reply on my phone</p>
+      </a>
+      <a class="contact-card" href="mailto:arthur.allvess@gmail.com">
+        <p class="kind">E-mail</p>
+        <p class="value">arthur.allvess@gmail.com</p>
+        <p class="note">For proposals</p>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/arthur-alves-santos/">
+        <p class="kind">LinkedIn</p>
+        <p class="value">/in/arthur-alves-santos</p>
+        <p class="note">Full professional profile</p>
+      </a>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-gold" href="https://wa.me/5511991807459">Message on WhatsApp</a>
+      <a class="btn btn-blue" href="https://calendar.app.google/xVYbJuRwhggkGBY39">Schedule a call</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Arthur Santos — Technical SEO, GEO/LLMO &amp; Data</span>
+    <a href="#cases">Some of my cases</a>
+    <span>Osasco/SP · Brazil</span>
+  </div>
+</footer>
+
+</body>
+</html>
